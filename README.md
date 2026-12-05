@@ -1,2 +1,6 @@
-# khatacore
-Core banking &amp; ATM simulator from scratch: double-entry ledger, concurrency-safe transfers, idempotent ATM withdrawals, JWT/RBAC security and load testing. FastAPI + PostgreSQL. Educational, no real money.
+# KhataCore
+
+A from-scratch core banking and ATM simulator. Educational project, no real money.
+
+**Status:** v1 in progress (core banking).
+
