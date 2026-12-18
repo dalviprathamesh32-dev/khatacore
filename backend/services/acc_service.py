@@ -23,7 +23,7 @@ def create_acc (db : Session , userinput : AccountCreate) -> Account:
         db.add(new_acc)
         db.commit()
         db.refresh(new_acc)
-    except(IntegrityError) :
+    except IntegrityError :
         db.rollback()
         raise ValueError("Email already exist")
 
